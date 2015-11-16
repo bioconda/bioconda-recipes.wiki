@@ -7,7 +7,7 @@ Since we expect to soon hit the 3GB storage limit, we would like to evaluate pos
 
 For details, we cordially invite you to visit the project homepage at https://bioconda.github.io.
 
-Sincerely,
+Sincerely,  
 Johannes Köster (Dana-Farber Cancer Institute, Harvard T.H. Chan School of Public Health)  
 Brad Chapman (Harvard T.H. Chan School of Public Health)  
 Ryan Dale (National Institutes of Health)  
