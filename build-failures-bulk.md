@@ -1,5 +1,4 @@
 # Build failures on `bulk`
 Automatically updated list of build failures that currently block builds from the listed recipes on the `bulk` branch.
-| recipe         |   downloads |   depending | skiplisted   | category   | build failures                                                                                                                                                                                                           | pull requests                                                                         |
-|:---------------|------------:|------------:|:-------------|:-----------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------|
-| recipes/ms2pip |       13650 |           0 | True         | ,          | [linux-64](https://github.com/bioconda/bioconda-recipes/blob/bulk/recipes/ms2pip/build_failure.linux-64.yaml), [osx-64](https://github.com/bioconda/bioconda-recipes/blob/bulk/recipes/ms2pip/build_failure.osx-64.yaml) | [show](https://github.com/bioconda/bioconda-recipes/pulls?q=is%3Apr+is%3Aopen+ms2pip) |
+| recipe   | downloads   | depending   | skiplisted   | category   | build failures   | pull requests   |
+|----------|-------------|-------------|--------------|------------|------------------|-----------------|
